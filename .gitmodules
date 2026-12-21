@@ -11,6 +11,15 @@
 	url = https://github.com/rootcoder007/noqtis
 	branch = main
 	subdir = bindings/r
+[submodule "pacwiz"]
+	path = pacwiz
+	url = https://github.com/rootcoder007/pacwiz
+	branch = main
+	subdir = r
+[submodule "rkanary"]
+	path = rkanary
+	url = https://github.com/rootcoder007/rkanary
+	branch = main
 [submodule "rmorie"]
 	path = rmorie
 	url = https://github.com/rootcoder007/rmorie
